@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: yookassa-starter
+
+yookassa:
+  service:
+    createPayment: https://api.yookassa.ru/v3/payments
+  credential:
+    shopId: ${shop_id}
+    secretKey: ${secret_key}
