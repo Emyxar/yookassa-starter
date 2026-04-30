@@ -12,10 +12,9 @@ import ru.emyxar.yookassastarter.dto.createPayment.CreatePaymentRs;
 
 import java.util.UUID;
 
-
 @Service
 @RequiredArgsConstructor
-public class YookassaPaymantClient {
+public class YookassaPaymentClient {
 
     @Value("${yookassa.credential.shopId}")
     private String shopId;
